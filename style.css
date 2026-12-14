@@ -1,0 +1,49 @@
+@font-face{font-family:"DoHyeon";src:url(fonts/dohyeon.woff2) format("woff2");font-display:swap}
+:root{--hanji:#f7efdf;--nam:#27407a;--sanho:#ff8a6b;--ink:#2a2b33;--line:#d8c8a8;--soft:#efe2c6}
+*{box-sizing:border-box}
+html{background:var(--hanji);color:var(--ink);font:16px/1.78 "Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0}
+.wrap{max-width:40rem;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+.draftbar{background:#ffe08a;color:#3b3200;font-size:.86rem;line-height:1.5;padding:.6rem 1.25rem;text-align:center}
+header{display:flex;align-items:center;gap:.5rem;padding:.25rem 0 1rem}
+.mark{width:2.4rem;height:1.6rem;flex:none}
+.brand{font-family:"DoHyeon",sans-serif;font-size:1.3rem;color:var(--nam);text-decoration:none;letter-spacing:.01em}
+nav{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 1.75rem}
+nav a{font-family:"DoHyeon",sans-serif;font-size:.95rem;color:var(--nam);text-decoration:none;border:1.6px solid var(--nam);border-radius:999px;padding:.28em .85em .22em;background:#fffaf0}
+nav a:hover{border-color:var(--sanho);color:#c4533a}
+nav a[aria-current]{background:var(--nam);color:var(--hanji);border-color:var(--nam)}
+h1{font-family:"DoHyeon",sans-serif;font-weight:400;color:var(--nam);font-size:2rem;line-height:1.25;margin:.25rem 0 1rem}
+h2{font-family:"DoHyeon",sans-serif;font-weight:400;color:var(--nam);font-size:1.25rem;line-height:1.35;margin:2.2rem 0 .6rem;padding-bottom:.45rem;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='6'%3E%3Cpath d='M1 3c4-3 8 3 12 0s8 3 12 0 8 3 12 0 8 3 10 0' fill='none' stroke='%2327407a' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") left bottom no-repeat}
+p,li{word-break:keep-all;overflow-wrap:anywhere}
+ul,ol{padding-left:1.3rem}
+li{margin:.2rem 0}
+strong{color:var(--nam)}
+a{color:var(--nam);text-decoration-color:var(--sanho);text-decoration-thickness:2px;text-underline-offset:3px}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--nam);outline-offset:3px;border-radius:6px}
+.tbl{overflow-x:auto;margin:1rem 0;border:1.5px solid var(--nam);border-radius:12px;background:#fffaf0}
+table{border-collapse:collapse;width:100%;font-size:.88rem;line-height:1.6}
+th,td{text-align:left;vertical-align:top;padding:.55rem .7rem;border-bottom:1px solid var(--line);word-break:keep-all}
+th{background:var(--soft);color:var(--nam);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap;color:var(--nam);font-weight:600}
+.cards{margin:1rem 0}
+.card{border:1.5px solid var(--nam);border-radius:12px;background:#fffaf0;padding:.8rem .95rem .5rem;margin:0 0 .7rem}
+.card h3{font-size:1rem;color:var(--nam);margin:0 0 .45rem;line-height:1.5}
+.card h3 span{display:block;font-size:.75rem;font-weight:400;color:#7a6f58}
+.card dl{margin:0;font-size:.9rem;line-height:1.6}
+.card dt{font-size:.75rem;color:#7a6f58;margin-top:.45rem;padding-top:.45rem;border-top:1px solid var(--line)}
+.card dd{margin:.1rem 0 .2rem;word-break:keep-all;overflow-wrap:anywhere}
+.btn{display:inline-block;margin:.4rem 0 .2rem;font-family:"DoHyeon",sans-serif;font-size:1.05rem;color:#fff;background:var(--sanho);text-decoration:none;padding:.65em 1.25em .55em;border-radius:14px;box-shadow:0 3px 0 #d8664a}
+.list{list-style:none;padding:0;margin:0}
+.list li{border-top:1.5px dashed var(--line);padding:.85rem 0;margin:0}
+.list li:last-child{border-bottom:1.5px dashed var(--line)}
+.list a{font-family:"DoHyeon",sans-serif;font-size:1.2rem;text-decoration:none;color:var(--nam)}
+.list a:hover{color:#c4533a}
+.list span{display:block;font-size:.9rem;color:#5d5a52}
+.lead{font-size:1.02rem;margin:0 0 1.5rem}
+mark.blank{background:#ffe08a;color:inherit;padding:0 .15em;border-radius:3px}
+mark.draft{background:#d6e4ff;color:var(--nam);padding:0 .3em;border-radius:3px;font-size:.85em}
+footer{margin-top:3rem;padding-top:1rem;border-top:1.5px dashed var(--nam);font-size:.85rem;color:#5d5a52}
+footer a{color:inherit}
+@media (max-width:30rem){h1{font-size:1.7rem}th,td{padding:.5rem .55rem}}
